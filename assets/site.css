@@ -83,8 +83,8 @@ section{padding:84px 0}
 .task u::after{content:"";position:absolute;inset:0 calc(100% - var(--w)) 0 0;background:var(--text)}
 .task em{color:var(--good);font-style:normal}
 .rule{margin-top:16px;padding:12px 14px;border-left:4px solid var(--warn);background:rgba(240,176,72,.08);color:var(--muted);font-size:15px}
-.compounds{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin-top:22px}
-.compound{text-align:center;font:600 12px "Plex Mono",monospace;text-transform:uppercase;color:var(--muted)}
+.compounds{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;margin-top:22px}
+.compound{text-align:center;font:600 12px "Plex Mono",monospace;text-transform:uppercase;color:var(--muted);overflow-wrap:anywhere}
 .compound b{display:block;color:var(--text);font-size:13px;margin:8px 0 2px}
 .tire{width:52px;height:52px;border-radius:50%;margin:0 auto;border:9px solid #1b1e23;box-shadow:0 0 0 4px var(--c),inset 0 0 0 3px #08090B;background:#2a2e35}
 
@@ -191,6 +191,6 @@ tr:hover td{background:rgba(255,255,255,.025)}
   .side b{grid-column:1/-1}
   .trackrow{grid-template-columns:minmax(0,1fr)}
   section{padding:56px 0}
-  .compounds{gap:4px}
+  .compounds{grid-template-columns:repeat(3,minmax(0,1fr));gap:18px 6px}
   .tire{width:42px;height:42px;border-width:7px}
 }
