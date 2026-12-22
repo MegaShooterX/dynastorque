@@ -1,0 +1,16 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='2048' height='256' viewBox='0 0 1504 188'>
+<path fill='#FF6A00' fill-rule='evenodd' transform='matrix(1.14147419 0 -0.22829484 1.14147419 47.06385869 36.92629076)' d='M0 0 L47 0 Q92 0 92 43 L92 57 Q92 100 47 100 L0 100 Z M28 24 L28 76 L45 76 Q64 76 64 56 L64 44 Q64 24 45 24 Z'/>
+<path fill='#FFFFFF' fill-rule='evenodd' transform='matrix(1.14147419 0 -0.22829484 1.14147419 47.06385869 36.92629076)' d='M80 0 L164 0 L158 24 L139 24 L139 100 L111 100 L111 24 L97 24 Q93 8 80 0 Z'/>
+<path fill='#FFFFFF' fill-rule='evenodd' transform='matrix(1 0 -0.2 1 300 44)' d='M0 0H57Q102 0 102 43V57Q102 100 57 100H0ZM28 24V76H54Q74 76 74 56V44Q74 24 54 24Z'/>
+<path fill='#FFFFFF' fill-rule='evenodd' transform='matrix(1 0 -0.2 1 398 44)' d='M0 0H32L55 37L78 0H109L69 61V100H41V61Z'/>
+<path fill='#FFFFFF' fill-rule='evenodd' transform='matrix(1 0 -0.2 1 509 44)' d='M0 100V0H29L74 57V0H101V100H73L27 42V100Z'/>
+<path fill='#FFFFFF' fill-rule='evenodd' transform='matrix(1 0 -0.2 1 616 44)' d='M0 100L42 0H76L117 100H87L80 82H36L29 100ZM45 60H72L59 25Z'/>
+<path fill='#FFFFFF' fill-rule='evenodd' transform='matrix(1 0 -0.2 1 737 44)' d='M94 0L88 23H34Q27 23 27 29Q27 34 34 35L69 40Q95 44 95 68Q95 100 61 100H0L6 77H60Q68 77 68 71Q68 65 60 64L26 59Q0 55 0 31Q0 0 34 0Z'/>
+<path fill='#FFFFFF' fill-rule='evenodd' transform='matrix(1 0 -0.2 1 838 44)' d='M0 0H97V24H62V100H34V24H0Z'/>
+<path fill='#FFFFFF' fill-rule='evenodd' transform='matrix(1 0 -0.2 1 940 44)' d='M44 -1H62Q106 -1 106 41V59Q106 101 62 101H44Q0 101 0 59V41Q0 -1 44 -1ZM46 23Q28 23 28 42V58Q28 77 46 77H60Q78 77 78 58V42Q78 23 60 23Z'/>
+<path fill='#FFFFFF' fill-rule='evenodd' transform='matrix(1 0 -0.2 1 1057 44)' d='M0 0H65Q100 0 100 34Q100 57 80 65L105 100H72L51 69H28V100H0ZM28 23V47H60Q72 47 72 35Q72 23 60 23Z'/>
+<path fill='#FFFFFF' fill-rule='evenodd' transform='matrix(1 0 -0.2 1 1166 44)' d='M44 -1H62Q106 -1 106 41V59Q106 101 62 101H44Q0 101 0 59V41Q0 -1 44 -1ZM46 23Q28 23 28 42V58Q28 77 46 77H60Q78 77 78 58V42Q78 23 60 23Z'/>
+<path fill='#FFFFFF' fill-rule='evenodd' transform='matrix(1 0 -0.2 1 1283 44)' d='M0 0H28V58Q28 77 46 77H56Q74 77 74 58V0H102V60Q102 101 59 101H43Q0 101 0 60Z'/>
+<path fill='#FFFFFF' fill-rule='evenodd' transform='matrix(1 0 -0.2 1 1398 44)' d='M0 0H89L83 23H28V39H78V60H28V77H89L83 100H0Z'/>
+<path fill='#FFFFFF' fill-rule='evenodd' transform='matrix(1 0 -0.2 1 1166 44)' d='M49 56H78L113 113H83Z'/>
+</svg>
