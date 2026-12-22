@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>レース戦略 | DynasTorque ウィキ</title>
+<meta name="description" content="DynasTorqueのレースの仕組み：ペース、タイヤコンパウンド、ピットストップ、燃料、雨、セーフティカー、ダメージ、ポイントについて解説します。">
+<link rel="canonical" href="https://megashooterx.github.io/dynastorque/ja/wiki/race-strategy/">
+<link rel="alternate" hreflang="en" href="https://megashooterx.github.io/dynastorque/wiki/race-strategy/"><link rel="alternate" hreflang="pt-BR" href="https://megashooterx.github.io/dynastorque/pt/wiki/estrategia-de-corrida/"><link rel="alternate" hreflang="es" href="https://megashooterx.github.io/dynastorque/es/wiki/estrategia-de-carrera/"><link rel="alternate" hreflang="de" href="https://megashooterx.github.io/dynastorque/de/wiki/rennstrategie/"><link rel="alternate" hreflang="fr" href="https://megashooterx.github.io/dynastorque/fr/wiki/strategie-de-course/"><link rel="alternate" hreflang="it" href="https://megashooterx.github.io/dynastorque/it/wiki/strategia-di-gara/"><link rel="alternate" hreflang="ru" href="https://megashooterx.github.io/dynastorque/ru/wiki/strategiya-gonki/"><link rel="alternate" hreflang="ja" href="https://megashooterx.github.io/dynastorque/ja/wiki/race-strategy/"><link rel="alternate" hreflang="ko" href="https://megashooterx.github.io/dynastorque/ko/wiki/race-strategy/"><link rel="alternate" hreflang="zh-Hans" href="https://megashooterx.github.io/dynastorque/zh/wiki/race-strategy/"><link rel="alternate" hreflang="x-default" href="https://megashooterx.github.io/dynastorque/wiki/race-strategy/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="DynasTorque">
+<meta property="og:title" content="レース戦略 | DynasTorque ウィキ">
+<meta property="og:description" content="DynasTorqueのレースの仕組み：ペース、タイヤコンパウンド、ピットストップ、燃料、雨、セーフティカー、ダメージ、ポイントについて解説します。">
+<meta property="og:url" content="https://megashooterx.github.io/dynastorque/ja/wiki/race-strategy/">
+<meta property="og:image" content="https://megashooterx.github.io/dynastorque/media/hero.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#08090B">
+<link rel="icon" type="image/png" href="../../../assets/icon.png">
+<link rel="preload" as="font" type="font/ttf" href="../../../assets/fonts/Archivo-Title.ttf" crossorigin>
+<link rel="stylesheet" href="../../../assets/site.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "DynasTorque", "item": "https://megashooterx.github.io/dynastorque/ja/"}, {"@type": "ListItem", "position": 2, "name": "DynasTorque ウィキ", "item": "https://megashooterx.github.io/dynastorque/ja/wiki/"}, {"@type": "ListItem", "position": 3, "name": "レース戦略", "item": "https://megashooterx.github.io/dynastorque/ja/wiki/race-strategy/"}]}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+<a class="logo" href="../../../ja/"><img src="../../../assets/logo.webp" alt="DynasTorque" width="256" height="22"></a>
+<nav><a href="../../../ja/#game">ゲーム概要</a><a href="../../../ja/#race">レース当日</a><a href="../../../ja/#tracks">サーキット</a><a href="../../../ja/#eras">技術時代</a><a href="../../../ja/wiki/" class=here>Wiki</a><a href="../../../ja/#faq">よくある質問</a></nav>
+<details class="lang"><summary>ja</summary><div><a href="../../../wiki/race-strategy/" data-lang="en" lang="en">English</a><a href="../../../pt/wiki/estrategia-de-corrida/" data-lang="pt" lang="pt-BR">Português</a><a href="../../../es/wiki/estrategia-de-carrera/" data-lang="es" lang="es">Español</a><a href="../../../de/wiki/rennstrategie/" data-lang="de" lang="de">Deutsch</a><a href="../../../fr/wiki/strategie-de-course/" data-lang="fr" lang="fr">Français</a><a href="../../../it/wiki/strategia-di-gara/" data-lang="it" lang="it">Italiano</a><a href="../../../ru/wiki/strategiya-gonki/" data-lang="ru" lang="ru">Русский</a><a href="../../../ja/wiki/race-strategy/" data-lang="ja" lang="ja">日本語</a><a href="../../../ko/wiki/race-strategy/" data-lang="ko" lang="ko">한국어</a><a href="../../../zh/wiki/race-strategy/" data-lang="zh" lang="zh-Hans">简体中文</a></div></details>
+<a class="get" href="../../../go/?s=site">ダウンロード</a>
+</div></header>
+<main class="page"><div class="wrap"><div class="crumbs"><a href="../../../ja/">DynasTorque</a> / <a href="../../../ja/wiki/">Wikiへ戻る</a></div><div class="cols"><aside class="side"><b>ガイド</b><a href="../../../ja/wiki/first-season/">最初のシーズン</a><a href="../../../ja/wiki/race-strategy/" class=here>レース戦略</a><b>リファレンス</b><a href="../../../ja/wiki/parts/">パーツ一覧</a><a href="../../../ja/wiki/tracks/">サーキット一覧</a><a href="../../../ja/wiki/research/">研究と技術時代</a><a href="../../../ja/wiki/headquarters/">本部</a><a href="../../../ja/wiki/team/">チームとライバル</a><a href="../../../ja/wiki/money/">資金とスポンサー</a></aside><article><h1>レース戦略</h1><p class="lead">レースを左右するあらゆる要素と、ゲーム内で使用される数値について解説します。</p><h2>ペース</h2><p>マシンは「温存」「ノーマル」「アタック」の3モードで走行します。アタックは1周の速度が上がりますが、タイヤの摩耗と燃料消費が増え、ミスや接触のリスクも高まります。温存はその逆で、スティントを延ばす際に有効です。</p><h2>タイヤ</h2><p>ドライ路面ではスリックタイヤが最大のグリップを発揮します。路面が濡れるとインターミディエイト、さらにウェットが速くなります。各コンパウンドには限界点があり、それを超えるとグリップが急激に低下し、パンクのリスクも高まります。</p><div class="scroll"><table><thead><tr><th>コンパウンド</th><th class=n>グリップ</th><th class=n>1kmあたりの摩耗</th><th class=n>限界点</th></tr></thead><tbody><tr><td><span class="sw" style="background:#E8463C"></span>ソフト</td><td class=n>1.035</td><td class=n>1.7%</td><td class=n>55%</td></tr><tr><td><span class="sw" style="background:#F2C230"></span>ミディアム</td><td class=n>1.018</td><td class=n>1.22%</td><td class=n>62%</td></tr><tr><td><span class="sw" style="background:#F1F1F1"></span>ハード</td><td class=n>1</td><td class=n>0.85%</td><td class=n>70%</td></tr><tr><td><span class="sw" style="background:#3CCB6B"></span>インター</td><td class=n>0.99</td><td class=n>1.05%</td><td class=n>66%</td></tr><tr><td><span class="sw" style="background:#38B2FF"></span>ウェット</td><td class=n>0.955</td><td class=n>1.1%</td><td class=n>70%</td></tr></tbody></table></div><h2>ピットストップ</h2><p>ピットでのロスは、ピットレーンの走行時間と停止時間の合計です。停止時間はピットクルーの作業に依存し、タイヤ交換、燃料補給、破損したノーズの交換やパーツ修理を行います。クルーのレベルとピット練習で作業時間を短縮し、ホイールナットの締め忘れ等のミスを防げます。ピット練習は8段階あり、クルーの能力はレースごとにわずかに低下します。</p><h2>燃料</h2><p>マシンは最初のスティント分と予備の燃料を積んでスタートし、ピットストップでゴールまでの燃料を補給します。ピットパネルで残り周回数を確認し、燃料切れにならないよう注意してください。空になると強制的にピットインとなります。</p><h2>接触とダメージ</h2><p>サイドバイサイドのバトルでは接触が発生することがあります。接触によりフロントウイングの破損、パーツの緩み、タイヤのパンクが起こります。因縁のあるドライバー同士は接触頻度が高まります。ウイングが壊れると、ピットでノーズを交換するまでラップタイムが低下します。</p><h2>雨とセーフティカー</h2><p>予報で今後の降水確率を確認しましょう。小雨は路面を湿らせる程度ですが、大雨は視界を悪化させます。セーフティカーが出動すると全車が密集し、ピットストップの相対的なロスが軽減されます。</p><h2>ルール</h2><h3>ピットストップ義務</h3><p>ドライレースでは2種類のタイヤ使用が必須。</p><h3>P10までポイント付与</h3><p>P8までではなく、25-18-15-12-10-8-6-4-2-1で配分。</p><h3>賞金分配</h3><p>ラウンド賞金の順位間格差が縮小。</p><h3>設計制限</h3><p>1シーズンにつき最大3パーツまで設計可能。</p><h3>標準ブレーキ</h3><p>自社設計ブレーキを禁止。サプライヤー製のみ使用可。</p><h2>ポイント</h2><div class="scroll"><table><thead><tr><th>順位</th><th class=n>ポイント</th></tr></thead><tbody><tr><td><span class="pos">P1</span></td><td class=n>25</td></tr><tr><td><span class="pos">P2</span></td><td class=n>18</td></tr><tr><td><span class="pos">P3</span></td><td class=n>15</td></tr><tr><td><span class="pos">P4</span></td><td class=n>12</td></tr><tr><td><span class="pos">P5</span></td><td class=n>10</td></tr><tr><td><span class="pos">P6</span></td><td class=n>8</td></tr><tr><td><span class="pos">P7</span></td><td class=n>6</td></tr><tr><td><span class="pos">P8</span></td><td class=n>4</td></tr></tbody></table></div></article></div></div></main>
+<div class="flag"></div>
+<footer><div class="wrap">
+<img src="../../../assets/logo.webp" alt="DynasTorque" width="210" height="18">
+<span>Praia Mar Dev制作</span>
+<a href="../../../privacy.html">プライバシーポリシー</a>
+<a href="../../../ja/wiki/">Wiki</a>
+<span>当サイトの数値はゲーム内のデータファイルに基づいています。</span>
+</div></footer>
+<script>document.querySelectorAll('[data-lang]').forEach(function(a){a.addEventListener('click',function(){try{localStorage.setItem('dtLang',a.dataset.lang)}catch(e){}})})</script>
+</body>
+</html>
